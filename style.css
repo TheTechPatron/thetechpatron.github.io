@@ -60,6 +60,7 @@ header {
   text-decoration: none;
 }
 
+/* Unused Tag
 .brand-logo {
   width: 44px;
   height: 44px;
@@ -71,14 +72,19 @@ header {
   flex-shrink: 0;
   transition: background var(--transition);
 }
+*/
 
+/* Unused Tags
 .brand-logo svg {
   width: 26px;
   height: 26px;
   fill: var(--white);
 }
+*/
 
-.brand:hover .brand-logo { background: var(--purple-dark); }
+.brand:hover .brand-logo { 
+  background: var(--purple-dark);
+}
 
 .brand-logo-img {
   width: 44px;
@@ -142,6 +148,7 @@ nav ul li a.active {
   cursor: pointer;
   line-height: 1;
 }
+
 
 .page-hero {
   background: linear-gradient(135deg, var(--purple) 0%, var(--purple-dark) 100%);
@@ -450,9 +457,11 @@ nav ul li a.active {
 .info-label { font-size: 0.75rem; color: var(--ink-light); font-weight: 500; text-transform: uppercase; letter-spacing: 0.06em; }
 .info-value { font-size: 0.93rem; color: var(--ink); font-weight: 500; }
 
-
+/* Unused
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+*/
 
+/* Unused
 .form-group { margin-bottom: 1.15rem; }
 
 .form-group label {
@@ -486,6 +495,7 @@ nav ul li a.active {
 }
 
 .form-group textarea { min-height: 130px; resize: vertical; }
+*/
 
 footer {
   background: var(--ink);
@@ -563,31 +573,14 @@ footer {
 
 @media (max-width: 820px) {
   .contact-layout { grid-template-columns: 1fr; gap: 2rem; }
-  .form-row { grid-template-columns: 1fr; }
+  /* Unused .form-row { grid-template-columns: 1fr; } */
   .footer-top { flex-direction: column; }
   .footer-nav { gap: 2rem; }
 }
 
 @media (max-width: 1000px) {
   .nav-toggle { display: flex; align-items: center; }
-  nav { display: none; position: absolute; top: 70px; left: 0; right: 0; background: var(--white); padding: 1rem; border-top: 1px solid var(--border); box-shadow: var(--shadow-md); }
-  nav.open { display: block; }
-  nav ul { flex-direction: column; }
-  nav ul li a { padding: 0.6rem 1rem; display: block; }
-  .hero { padding: 5rem 1.5rem 4rem; }
-  .hero-ctas { flex-direction: column; align-items: center; }
-  .section { padding: 3.5rem 1.5rem; }
-}
-
-/* Hide the checkbox itself */
-.nav-check {
-  display: none;
-}
-
-@media (max-width: 1000px) {
-  .nav-toggle { display: flex; align-items: center; }
-
-  nav {
+  nav { 
     display: none;
     position: absolute;
     top: 70px;
@@ -596,18 +589,16 @@ footer {
     background: var(--white);
     padding: 1rem;
     border-top: 1px solid var(--border);
-    box-shadow: var(--shadow-md);
+    box-shadow: var(--shadow-md); 
   }
-
+  nav.open { display: block; }
   .nav-check:checked ~ nav { display: block; }
-
   nav ul { flex-direction: column; }
   nav ul li a { padding: 0.6rem 1rem; display: block; }
   .hero { padding: 5rem 1.5rem 4rem; }
   .hero-ctas { flex-direction: column; align-items: center; }
   .section { padding: 3.5rem 1.5rem; }
 }
-
 
 .vc-body {
   background: var(--ink);
